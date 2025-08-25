@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rent Houses in My City</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 20px;">
+  <h1>🏠 Rent Houses in My City</h1>
+  <p>Here are the available houses for rent:</p>
+
+  <div style="border:1px solid #ccc; padding:10px; margin-bottom:15px;">
+    <h3>1 BHK Flat - Sector 5</h3>
+    <p><strong>Rent:</strong> ₹6,500/month</p>
+    <p><strong>Location:</strong> Near City Mall</p>
+    <p><strong>Contact:</strong> Details available after payment</p>
+  </div>
+
+</body>
+</html>
